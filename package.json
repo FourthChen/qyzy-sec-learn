@@ -1,0 +1,20 @@
+{
+  "name": "qyzy-sec-learn",
+  "private": true,
+  "version": "1.0.0",
+  "description": "庆阳职业技术学院 数字信息系 职业技能大赛 · 信息安全管理与评估 学习站",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173"
+  },
+  "dependencies": {
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "vite": "^6.0.7"
+  }
+}
