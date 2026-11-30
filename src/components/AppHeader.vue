@@ -93,9 +93,11 @@ const links = [
 }
 .nav a:hover { color: var(--text); background: rgba(56, 189, 248, 0.08); }
 .nav a.router-link-exact-active {
-  color: #06111f;
-  background: linear-gradient(135deg, #38bdf8, #818cf8);
+  color: var(--cyan);
+  background: rgba(56, 189, 248, 0.14);
+  border: 1px solid rgba(56, 189, 248, 0.38);
   font-weight: 700;
+  box-shadow: inset 0 0 0 1px rgba(56, 189, 248, 0.06);
 }
 
 .burger {
