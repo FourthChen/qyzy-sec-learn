@@ -62,6 +62,22 @@
         </div>
       </section>
 
+      <section class="card block contact-block">
+        <h3>{{ contact.title }}</h3>
+        <div class="contact-row">
+          <div class="qr-box">
+            <img :src="contact.wechat" :alt="contact.wechatLabel" decoding="async" />
+          </div>
+          <div class="contact-info">
+            <p class="muted">{{ contact.note }}</p>
+            <ul class="dots">
+              <li v-for="t in contact.tips" :key="t">{{ t }}</li>
+            </ul>
+            <router-link to="/policy" class="btn">查看完整政策与激励 →</router-link>
+          </div>
+        </div>
+      </section>
+
       <section class="card block contact">
         <h3>给学弟学妹的一句话</h3>
         <p>
@@ -75,6 +91,7 @@
 
 <script setup>
 import { compInfo } from '../data/stages.js'
+import { contact } from '../data/policy.js'
 </script>
 
 <style scoped>
@@ -114,4 +131,33 @@ code {
 .links { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
 .contact { border-left: 3px solid var(--green); }
 .contact p { margin: 0; font-size: 14px; color: var(--muted); }
+
+.contact-block { border-left: 3px solid var(--cyan); }
+.contact-block h3 { color: var(--cyan); }
+.contact-row {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 24px;
+  align-items: start;
+  margin-top: 6px;
+}
+.qr-box {
+  width: 180px;
+  height: 180px;
+  padding: 10px;
+  background: #fff;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 18px 40px -26px var(--cyan);
+}
+.qr-box img { width: 100%; height: 100%; object-fit: contain; border-radius: 8px; }
+.contact-info p.muted { font-size: 13.5px; margin: 0 0 10px; }
+.contact-info ul.dots li { font-size: 13px; }
+.contact-info .btn { margin-top: 14px; }
+
+@media (max-width: 680px) {
+  .contact-row { grid-template-columns: 1fr; }
+  .qr-box { width: 160px; height: 160px; }
+}
 </style>

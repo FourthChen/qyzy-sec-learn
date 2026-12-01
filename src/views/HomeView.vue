@@ -44,6 +44,25 @@
       </div>
     </section>
 
+    <!-- 免试专升本激励条 -->
+    <section class="container block">
+      <router-link to="/policy" class="boost">
+        <div class="boost-main">
+          <span class="boost-badge">政策红利</span>
+          <h2>省二以上，免试专升本</h2>
+          <p>
+            获得甘肃省职业院校学生技能大赛个人或团体二等奖及以上的应届毕业生，
+            可免于参加全省统一文化课考试，直接申请本科院校的专业能力测试。
+            一次备赛，一条看得见的升学通道。
+          </p>
+        </div>
+        <div class="boost-go">
+          <span>查看政策详情 · 联系老师</span>
+          <span class="arrow">→</span>
+        </div>
+      </router-link>
+    </section>
+
     <!-- 三阶段 -->
     <section class="container block">
       <div class="section-head">
@@ -97,7 +116,7 @@
         <div class="eyebrow">Start Here</div>
         <h2>三条入口，任选一条开始</h2>
       </div>
-      <div class="grid cols-3 entry">
+      <div class="grid cols-4 entry">
         <router-link to="/resources" class="entry-card card">
           <span class="ico">01</span>
           <h3>按资源学</h3>
@@ -112,6 +131,11 @@
           <span class="ico">03</span>
           <h3>先测再学</h3>
           <p>30 道覆盖三阶段与法规的自测题，先摸清自己缺哪一块。</p>
+        </router-link>
+        <router-link to="/policy" class="entry-card card">
+          <span class="ico">04</span>
+          <h3>看政策激励</h3>
+          <p>免试专升本说明、甘肃与庆阳政策、学院口号目标与联系方式。</p>
         </router-link>
       </div>
     </section>
@@ -205,6 +229,57 @@ h1 { font-size: 46px; margin: 16px 0 18px; letter-spacing: -0.02em; }
 
 /* Blocks */
 .block { margin-top: 56px; }
+
+/* 免试专升本激励条 */
+.boost {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  flex-wrap: wrap;
+  padding: 24px 28px;
+  border-radius: 16px;
+  border: 1px solid rgba(52, 211, 153, 0.34);
+  background:
+    radial-gradient(560px 200px at 4% -30%, rgba(52, 211, 153, 0.18), transparent 72%),
+    linear-gradient(90deg, rgba(52, 211, 153, 0.12), rgba(56, 189, 248, 0.06));
+  color: var(--text);
+  text-decoration: none;
+  transition: all 0.22s ease;
+}
+.boost:hover {
+  border-color: rgba(52, 211, 153, 0.6);
+  transform: translateY(-2px);
+  text-decoration: none;
+  box-shadow: 0 18px 40px -28px var(--green);
+}
+.boost-badge {
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: var(--green);
+  border: 1px solid rgba(52, 211, 153, 0.5);
+  border-radius: 999px;
+  padding: 2px 10px;
+}
+.boost-main h2 { font-size: 23px; margin: 10px 0 8px; }
+.boost-main p { margin: 0; color: var(--muted); font-size: 13.5px; max-width: 640px; }
+.boost-go {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--green);
+  white-space: nowrap;
+}
+.boost-go .arrow { transition: transform 0.2s ease; }
+.boost:hover .boost-go .arrow { transform: translateX(4px); }
+
+@media (max-width: 680px) {
+  .boost { padding: 20px; }
+  .boost-main h2 { font-size: 20px; }
+}
 
 /* Abilities */
 .abilities { display: grid; grid-template-columns: 1fr 1fr; gap: 34px; padding: 30px; }

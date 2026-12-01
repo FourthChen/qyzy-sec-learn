@@ -37,6 +37,7 @@ const links = [
   { to: '/stage/s3', label: '阶段三' },
   { to: '/resources', label: '学习资源' },
   { to: '/plan', label: '备赛计划' },
+  { to: '/policy', label: '政策激励' },
   { to: '/quiz', label: '自测' },
   { to: '/about', label: '关于' }
 ]
